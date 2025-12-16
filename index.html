@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday ❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffdee9, #b5fffc);
+      padding-top: 90px;
+      color: #333;
+      text-align: center;
+    }
+
+    /* NAV BAR */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 15px 40px;
+      background: rgba(255, 255, 255, 0.95);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #e75480;
+    }
+
+    .nav-links a {
+      margin-left: 25px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 600;
+      color: #555;
+    }
+
+    .nav-links a:hover {
+      color: #e75480;
+    }
+
+    /* SLIDESHOW */
+    .slideshow {
+      width: 300px;
+      height: 400px;
+      margin: 40px auto;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .slideshow img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .slideshow img.active {
+      display: block;
+    }
+
+    h1 {
+      font-size: 48px;
+      color: #e75480;
+      margin-top: 20px;
+    }
+
+    h2 {
+      font-size: 26px;
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV BAR -->
+  <nav class="navbar">
+    <div class="logo">For Her Birthday🎉</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <!-- HOME CONTENT -->
+  <div class="slideshow">
+    <img src="Img2.jpeg" class="active">
+    <img src="Img1.jpeg">
+    <img src="Img3.jpeg">
+  </div>
+
+  <h1>Happy Birthday 🎂</h1>
+  <h2>To the most amazing girl💖</h2>
+
+  <script>
+    const slides = document.querySelectorAll('.slideshow img');
+    let index = 0;
+
+    setInterval(() => {
+      slides[index].classList.remove('active');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('active');
+    }, 3000);
+  </script>
+
+</body>
+</html>
